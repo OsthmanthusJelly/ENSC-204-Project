@@ -1,8 +1,9 @@
 # ENSC 204 Project
 ENSC 204 final project - Cupholder Phone Holder
-
-Group # 32 Final Project, Cupholder mounted Phone holder, with adjustable parts, 
-
+Group # 32
+Members:
+    Daniel Chen - 
+    
 
 
 Notes on Source Folders:
